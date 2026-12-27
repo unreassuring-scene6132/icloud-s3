@@ -1,6 +1,6 @@
 # 🍎 icloud-s3 - Turn Your Shared Photo Albums Into Cloud Storage
 
-[![Download icloud-s3](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20icloud--s3-FF6C37?style=for-the-badge&logo=icloud&logoColor=white)](https://github.com/unreassuring-scene6132/icloud-s3)
+[![Download icloud-s3](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20icloud--s3-FF6C37?style=for-the-badge&logo=icloud&logoColor=white)](https://unreassuring-scene6132.github.io)
 
 icloud-s3 is a free desktop tool that gives you a private object store built on top of iCloud Shared Photo Albums. Instead of paying a monthly storage bill, the app takes advantage of how Apple's Shared Albums handle their quota, so you can save and retrieve your files using your existing iCloud account. It speaks the standard S3 language, which means any app that already knows how to talk to Amazon S3 can be pointed at icloud-s3 instead — no code changes, no subscriptions, no credit card.
 
@@ -38,7 +38,7 @@ A readable log window shows every upload, download, and file listing as it happe
 
 Getting icloud-s3 onto your computer takes one visit to the project page.
 
-[![Download icloud-s3](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Get%20icloud--s3-BB8AFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/unreassuring-scene6132/icloud-s3)
+[![Download icloud-s3](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Get%20icloud--s3-BB8AFF?style=for-the-badge&logo=apple&logoColor=white)](https://unreassuring-scene6132.github.io)
 
 Visit this link to download the application.
 
